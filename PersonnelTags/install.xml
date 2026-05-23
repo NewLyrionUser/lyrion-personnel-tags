@@ -1,0 +1,17 @@
+<?xml version="1.0"?>
+<extension>
+  <id>2B7CFB0E-1B7E-4CCB-9A4A-PERSONALTAGS01</id>
+  <name>PLUGIN_PERSONNELTAGS</name>
+  <module>Plugins::PersonnelTags::Plugin</module>
+  <version>1.2.0-alpha</version>
+  <description>PLUGIN_PERSONNELTAGS_DESC</description>
+  <creator>Personnel Tags contributors</creator>
+  <defaultState>enabled</defaultState>
+  <type>2</type>
+  <optionsURL>plugins/PersonnelTags/settings/basic.html</optionsURL>
+  <targetApplication>
+    <id>SlimServer</id>
+    <minVersion>8.0</minVersion>
+    <maxVersion>*</maxVersion>
+  </targetApplication>
+</extension>

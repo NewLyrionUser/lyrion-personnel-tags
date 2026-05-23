@@ -1,0 +1,17 @@
+# tag name | mode
+# Container tags contain one or more credits.
+# Supported modes:
+#   name-role          Name - Role; Name (Role); Role: Name, Name
+#   role-name          Role: Name; Role = Name
+#   paired-role-name   Role; Name; Role; Name (MusicBrainz/Picard TIPL/IPLS style)
+
+PERSONNEL | name-role
+INSTRUMENTS | name-role
+VOCALS | name-role
+MUSICIANCREDITS | name-role
+MUSICIAN_CREDITS | name-role
+MUSICBRAINZ_PERFORMER | role-name
+INVOLVEDPEOPLE | paired-role-name
+INVOLVED_PEOPLE | paired-role-name
+TIPL | paired-role-name
+IPLS | paired-role-name

@@ -1,0 +1,79 @@
+[% PROCESS settings/header.html %]
+
+	[% WRAPPER settingSection %]
+		<p><b>Personnel Tags</b></p>
+		[% IF personneltags_message %]<p><b>[% personneltags_message | html %]</b></p>[% END %]
+		<p>
+			<input type="submit" class="stdclick" name="personneltags_rescan" value="Import credits now" />
+			<input type="submit" class="stdclick" name="personneltags_batched_start" value="Start native import" />
+			<input type="submit" class="stdclick" name="personneltags_batched_step" value="Continue native import" />
+		</p>
+		[% IF personneltags_native_batch_status %]
+			<p><b>Native import:</b>
+			[% IF personneltags_native_batch_status.done %]
+				Complete. Last inserted: [% personneltags_native_batch_status.last_imported %]. Last fetched: [% personneltags_native_batch_status.last_fetched %].
+			[% ELSIF personneltags_native_batch_status.active %]
+				[% personneltags_native_batch_status.role | html %]: [% personneltags_native_batch_status.offset %] / [% personneltags_native_batch_status.total %]. Last inserted: [% personneltags_native_batch_status.last_imported %]. Last fetched: [% personneltags_native_batch_status.last_fetched %].
+			[% ELSE %]
+				Not running.
+			[% END %]
+			</p>
+		[% END %]
+	[% END %]
+
+	[% WRAPPER settingSection title="Summary" %]
+		<p><b>[% personneltags_credit_rows %]</b> credits across <b>[% personneltags_credit_tracks %]</b> tracks. <b>[% personneltags_contributors %]</b> contributors, <b>[% personneltags_roles %]</b> role ids.</p>
+		<p><b>[% personneltags_source_rows %]</b> source rows -> <b>[% personneltags_unique_rows %]</b> displayed credits. <b>[% personneltags_duplicate_groups %]</b> duplicate source groups.</p>
+	[% END %]
+
+	[% WRAPPER settingSection title="Sources" %]
+		[% IF personneltags_source_summary.size %]
+			<table>
+				<tr><th align="left">Source</th><th align="right">Credits</th><th align="right">Tracks</th><th align="right">Contributors</th></tr>
+				[% FOREACH s = personneltags_source_summary %]
+					<tr><td>[% s.source_tag | html %]</td><td align="right">[% s.credits %]</td><td align="right">[% s.tracks %]</td><td align="right">[% s.contributors %]</td></tr>
+				[% END %]
+			</table>
+		[% ELSE %]
+			<p>No imported sources yet.</p>
+		[% END %]
+	[% END %]
+
+	[% IF personneltags_native_contributors.size %]
+	[% WRAPPER settingSection title="Native Contributors" %]
+		<table>
+			<tr><th align="left">Role</th><th align="right">Links</th><th align="right">Tracks</th><th align="right">Contributors</th></tr>
+			[% FOREACH n = personneltags_native_contributors %]
+				<tr><td>[% n.role_name | html %]</td><td align="right">[% n.links %]</td><td align="right">[% n.tracks %]</td><td align="right">[% n.contributors %]</td></tr>
+			[% END %]
+		</table>
+	[% END %]
+	[% END %]
+
+	[% IF personneltags_unmapped_roles.size %]
+	[% WRAPPER settingSection title="Unmapped Roles" %]
+		<table>
+			<tr><th align="left">Role</th><th align="right">Credits</th><th align="right">Tracks</th><th align="right">Contributors</th></tr>
+			[% FOREACH r = personneltags_unmapped_roles %]
+				<tr><td>[% r.role_text | html %]</td><td align="right">[% r.credits %]</td><td align="right">[% r.tracks %]</td><td align="right">[% r.contributors %]</td></tr>
+			[% END %]
+		</table>
+		[% IF personneltags_unmapped_suggestions.size %]
+			<pre>[% FOREACH s = personneltags_unmapped_suggestions %][% s.line | html %]
+[% END %]</pre>
+		[% END %]
+	[% END %]
+	[% END %]
+
+	[% IF personneltags_duplicate_sources.size %]
+	[% WRAPPER settingSection title="Duplicate Sources" %]
+		<table>
+			<tr><th align="left">Contributor</th><th align="left">Role</th><th align="left">Track</th><th align="left">Album</th><th align="left">Sources</th></tr>
+			[% FOREACH d = personneltags_duplicate_sources %]
+				<tr><td>[% d.contributor | html %]</td><td>[% d.role_text | html %]</td><td>[% d.track_title | html %]</td><td>[% d.album_title | html %]</td><td><code>[% d.sources | html %]</code></td></tr>
+			[% END %]
+		</table>
+	[% END %]
+	[% END %]
+
+[% PROCESS settings/footer.html %]

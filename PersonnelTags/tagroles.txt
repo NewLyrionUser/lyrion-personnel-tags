@@ -1,0 +1,82 @@
+# tag name | role alias
+# Role-specific tags. The tag name supplies the role; the tag value supplies the contributor(s).
+# Examples:
+#   ARRANGER=Gil Evans
+#   SOPRANO_SAXOPHONE=Wayne Shorter; Steve Lacy
+# becomes:
+#   Gil Evans - Arranger
+#   Wayne Shorter - Soprano Saxophone
+
+ARRANGER | arranger
+ORCHESTRATOR | orchestrator
+COMPOSER | composer
+SONGWRITER | songwriter
+LYRICIST | lyricist
+LYRICS_BY | lyricist
+
+PRODUCER | producer
+CO_PRODUCER | co-producer
+ASSOCIATE_PRODUCER | associate producer
+ADDITIONAL_PRODUCER | additional producer
+EXECUTIVE_PRODUCER | executive producer
+PROGRAMMING | programming
+ADDITIONAL_PROGRAMMING | additional programming
+SAMPLING | sampling
+
+ENGINEER | recording engineer
+RECORDING_ENGINEER | recording engineer
+MIXER | mixing engineer
+MIXING_ENGINEER | mixing engineer
+ASSISTANT_MIXING_ENGINEER | assistant mixing engineer
+MASTERING | mastering engineer
+MASTERING_ENGINEER | mastering engineer
+ASSISTANT_MASTERING_ENGINEER | assistant mastering engineer
+EDITOR | editing
+
+VOCALS | vocals
+LEAD_VOCALS | lead vocals
+BACKGROUND_VOCALS | background vocals
+BACKING_VOCALS | background vocals
+SPOKEN_VOCALS | spoken vocals
+RAP | rap
+
+GUITAR | guitar
+ELECTRIC_GUITAR | electric guitar
+ACOUSTIC_GUITAR | acoustic guitar
+BASS_GUITAR | bass guitar
+ELECTRIC_BASS | bass guitar
+DOUBLE_BASS | double bass
+PIANO | piano
+ELECTRIC_PIANO | electric piano
+KEYBOARD | keyboard
+KEYBOARDS | keyboard
+ORGAN | organ
+SYNTHESIZER | synthesizer
+DRUMS | drum kit
+DRUM_KIT | drum kit
+PERCUSSION | percussion
+CONGAS | congas
+SHAKERS | shakers
+TRUMPET | trumpet
+SAXOPHONE | saxophone
+SOPRANO_SAXOPHONE | soprano saxophone
+ALTO_SAXOPHONE | alto saxophone
+TENOR_SAXOPHONE | tenor saxophone
+BARITONE_SAXOPHONE | baritone saxophone
+CLARINET | clarinet
+BASS_CLARINET | bass clarinet
+FLUTE | flute
+VIOLIN | violin
+VIOLA | viola
+CELLO | cello
+HARP | harp
+SOUND_EFFECTS | sound effects
+
+A_R | a&r
+ART_DIRECTION | art direction
+DESIGN | design
+PHOTOGRAPHY | photography
+ILLUSTRATION | illustration
+LINER_NOTES | liner notes
+MANAGEMENT | management
+COORDINATION | coordination

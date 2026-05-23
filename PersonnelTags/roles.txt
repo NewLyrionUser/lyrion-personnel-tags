@@ -1,0 +1,254 @@
+# canonical_id | Display path | aliases separated by comma
+# Hierarchical role map for PersonnelTags.
+# Format: id | Top > Subgroup > Leaf Role | aliases
+# The display path is what controls the Credits hierarchy.
+
+# Composition / writing
+composer | Composition > Composer | composed by, composition, compositions, written by
+songwriter | Composition > Songwriter | songwriter, song writer, written by
+lyricist | Composition > Lyricist | lyrics, lyric writer, words, words by, lyrics by, lyrics written by
+arranger | Composition > Arranger | arrangement, arranged by
+string_arranger | Composition > Arranger > String Arranger | string arranger, strings arranger
+choir_arranger | Composition > Arranger > Choir Arranger | choir arranger, choral arranger
+horn_arranger | Composition > Arranger > Horn Arranger | horn arranger, brass arranger
+vocal_arranger | Composition > Arranger > Vocal Arranger | vocal arranger, vocals arranger
+orchestrator | Composition > Orchestrator | orchestrated by, orchestration
+
+# Performer: vocals, instruments, ensembles, conductor
+vocal | Performer > Vocals | vocal, vocals, singer, sung by
+lead_vocals | Performer > Vocals > Lead Vocals | lead vocal, lead vocals, main vocal, main vocals
+background_vocals | Performer > Vocals > Background Vocals | backing vocals, backing vocal, background vocal, bg vocals, bgv
+spoken_vocals | Performer > Vocals > Spoken Vocals | spoken vocal, spoken vocals, narration, narrator, spoken word
+rap | Performer > Vocals > Rap | rapper, rap vocals, emcee, mc
+
+conductor | Performer > Conductor | conducted by
+ensemble | Performer > Ensemble | group, band
+orchestra | Performer > Ensemble > Orchestra | orchestra
+choir | Performer > Ensemble > Choir | choir, chorus
+string_quartet | Performer > Ensemble > String Quartet | string quartet
+
+# Performer > Instruments: Bass
+bass_guitar | Performer > Instruments > Bass > Bass Guitar | bass guitar, electric bass, bassist, electric bass guitar
+double_bass | Performer > Instruments > Bass > Double Bass | upright bass, contrabass, acoustic bass, double bassist
+
+# Performer > Instruments: Guitar
+guitar | Performer > Instruments > Guitar | guitars, guitarist
+electric_guitar | Performer > Instruments > Guitar > Electric Guitar | electric guitar
+acoustic_guitar | Performer > Instruments > Guitar > Acoustic Guitar | acoustic guitar
+classical_guitar | Performer > Instruments > Guitar > Classical Guitar | classical guitar
+
+# Performer > Instruments: Keyboards
+keyboard | Performer > Instruments > Keyboards > Keyboard | keyboard, keyboards, keyboardist
+piano | Performer > Instruments > Keyboards > Piano | pianist
+electric_piano | Performer > Instruments > Keyboards > Electric Piano | rhodes, wurlitzer, fender rhodes
+organ | Performer > Instruments > Keyboards > Organ | organist, hammond organ
+synthesizer | Performer > Instruments > Keyboards > Synthesizer | synth, synthesizers, synthesiser, synthesisers
+
+# Performer > Instruments: Strings
+violin | Performer > Instruments > Strings > Violin | violinist, fiddle
+viola | Performer > Instruments > Strings > Viola | violist
+cello | Performer > Instruments > Strings > Cello | cellist
+harp | Performer > Instruments > Strings > Harp | harpist
+strings | Performer > Instruments > Strings > Strings (Ensemble) | string ensemble, strings, orchestra strings
+
+# Performer > Instruments: Woodwinds
+saxophone | Performer > Instruments > Woodwinds > Saxophone | sax, saxophonist
+soprano_saxophone | Performer > Instruments > Woodwinds > Saxophone > Soprano Saxophone | soprano saxophone, soprano sax
+alto_saxophone | Performer > Instruments > Woodwinds > Saxophone > Alto Saxophone | alto saxophone, alto sax
+tenor_saxophone | Performer > Instruments > Woodwinds > Saxophone > Tenor Saxophone | tenor saxophone, tenor sax
+baritone_saxophone | Performer > Instruments > Woodwinds > Saxophone > Baritone Saxophone | baritone saxophone, bari sax, baritone sax
+clarinet | Performer > Instruments > Woodwinds > Clarinet | clarinetist
+bass_clarinet | Performer > Instruments > Woodwinds > Bass Clarinet | bass clarinetist
+flute | Performer > Instruments > Woodwinds > Flute | flautist, flutist
+
+# Performer > Instruments: Brass
+trumpet | Performer > Instruments > Brass > Trumpet | trumpeter
+trombone | Performer > Instruments > Brass > Trombone | trombonist
+tuba | Performer > Instruments > Brass > Tuba | tubist
+
+# Performer > Instruments: Percussion
+drum_kit | Performer > Instruments > Percussion > Drum Kit | drums, drummer, drum kit, drumset, drum set
+percussion | Performer > Instruments > Percussion > Percussion | percussionist
+vibraphone | Performer > Instruments > Percussion > Vibraphone | vibes, vibraphonist
+marimba | Performer > Instruments > Percussion > Marimba | marimbist
+xylophone | Performer > Instruments > Percussion > Xylophone | xylophonist
+glockenspiel | Performer > Instruments > Percussion > Glockenspiel | glock
+congas | Performer > Instruments > Percussion > Congas | conga, congas
+shakers | Performer > Instruments > Percussion > Shakers | shaker, shakers
+
+# Performer > Instruments: Electronic / DJ
+sampler | Performer > Instruments > Electronic / DJ > Sampler | samples
+turntables | Performer > Instruments > Electronic / DJ > Turntables | turntablist, dj, scratching, scratches
+electronics | Performer > Instruments > Electronic / DJ > Electronics | electronic, electronic instruments
+
+# Performer > Instruments: Other Instruments
+accordion | Performer > Instruments > Other Instruments > Accordion | accordionist
+harmonica | Performer > Instruments > Other Instruments > Harmonica | harmonica player
+banjo | Performer > Instruments > Other Instruments > Banjo | banjoist
+mandolin | Performer > Instruments > Other Instruments > Mandolin | mandolinist
+ukulele | Performer > Instruments > Other Instruments > Ukulele | uke
+sound_effects | Performer > Instruments > Other Instruments > Sound Effects | sound effects, sound fx, sfx, effects
+
+# Production
+producer | Production > Producer | production, produced by, producers
+co_producer | Production > Co-Producer | co-producer, co producer
+associate_producer | Production > Associate Producer | associate producer
+additional_producer | Production > Additional Producer | additional producer
+programming | Production > Programming | programmed by, programming, drum programming, sequencing, sequencer
+additional_programming | Production > Programming > Additional Programming | additional programming, additional programmed by
+sampling | Production > Sampling | sample, samples, sampled by, sampling
+beatmaker | Production > Beatmaker | beats, beat maker, beatmaker
+
+# Engineering
+engineer | Engineering > Engineer | engineering, engineered by
+recording_engineer | Engineering > Recording Engineer | recorded by, recording engineer
+assistant_recording_engineer | Engineering > Recording Engineer > Assistant Recording Engineer | assistant recording engineer, recording assistant
+mixing_engineer | Engineering > Mixing Engineer | mix engineer, mixed by, mixing, mixer
+assistant_mixing_engineer | Engineering > Mixing Engineer > Assistant Mixing Engineer | assistant mixing engineer, assistant mixer, mix assistant, assistant mix, assistant mix engineer
+mastering_engineer | Engineering > Mastering Engineer | mastered by, mastering
+assistant_mastering_engineer | Engineering > Mastering Engineer > Assistant Mastering Engineer | assistant mastering engineer, mastering assistant
+assistant_engineer | Engineering > Assistant Engineer | assistant engineer, engineering assistant
+editing | Engineering > Editing | edited by, digital editing, audio editing, editor
+
+# Presentation
+executive_producer | Presentation > Executive Producer | executive production, executive producer
+ar | Presentation > A&R | a&r, artists and repertoire
+art_direction | Presentation > Art Direction | art director, art direction
+design | Presentation > Design | graphic design, sleeve design, cover design
+photography | Presentation > Photography | photographer, cover photography, photos, photo
+illustration | Presentation > Illustration | illustrator, illustrated by
+liner_notes | Presentation > Liner Notes | liner notes, notes, essay
+management | Presentation > Management | manager, managed by
+coordination | Presentation > Coordination | coordinator, project coordination, production coordination
+
+# v1.0.4 MusicBrainz-oriented role additions
+writer | Composition > Writer | writer, writers
+music_by | Composition > Music By | music by
+librettist | Composition > Librettist | libretto, libretto by
+adapter | Composition > Adapter | adaptation, adapted by
+translator | Composition > Translator | translated by, translation
+instrument_arranger | Composition > Arranger > Instrument Arranger | instrument arranger, instrumental arranger
+rhythm_arranger | Composition > Arranger > Rhythm Arranger | rhythm arranger
+
+voice | Performer > Vocals > Voice | voice, voices
+choir_vocals | Performer > Vocals > Choir Vocals | choir vocals, choral vocals
+soloist | Performer > Soloist | soloist, solo
+chorus_master | Performer > Chorus Master | chorus master, choir master
+concertmaster | Performer > Concertmaster | concertmaster, concert master, leader
+big_band | Performer > Ensemble > Big Band | big band
+
+fretless_bass | Performer > Instruments > Bass > Fretless Bass | fretless bass, fretless bass guitar
+synth_bass | Performer > Instruments > Bass > Synth Bass | synth bass, synthesizer bass
+twelve_string_guitar | Performer > Instruments > Guitar > 12-String Guitar | 12-string guitar, twelve-string guitar, 12 string guitar
+slide_guitar | Performer > Instruments > Guitar > Slide Guitar | slide guitar
+pedal_steel_guitar | Performer > Instruments > Guitar > Pedal Steel Guitar | pedal steel, pedal steel guitar
+clavinet | Performer > Instruments > Keyboards > Clavinet | clavinet
+mellotron | Performer > Instruments > Keyboards > Mellotron | mellotron
+bassoon | Performer > Instruments > Woodwinds > Bassoon | bassoonist
+oboe | Performer > Instruments > Woodwinds > Oboe | oboist
+english_horn | Performer > Instruments > Woodwinds > English Horn | english horn, cor anglais
+flugelhorn | Performer > Instruments > Brass > Flugelhorn | flugelhorn
+french_horn | Performer > Instruments > Brass > French Horn | french horn, horn
+bongos | Performer > Instruments > Percussion > Bongos | bongos, bongo
+tambourine | Performer > Instruments > Percussion > Tambourine | tambourine
+timpani | Performer > Instruments > Percussion > Timpani | timpani, kettledrums
+cymbals | Performer > Instruments > Percussion > Cymbals | cymbal, cymbals
+
+remix_producer | Production > Remix Producer | remix producer
+vocal_producer | Production > Vocal Producer | vocal producer
+reissue_producer | Production > Reissue Producer | reissue producer
+compilation_producer | Production > Compilation Producer | compilation producer
+music_supervisor | Production > Music Supervisor | music supervisor, supervisor
+remixer | Production > Remixer | remixer, remix
+
+audio_engineer | Engineering > Audio Engineer | audio engineer
+sound_engineer | Engineering > Sound Engineer | sound engineer
+balance_engineer | Engineering > Balance Engineer | balance engineer
+tape_operator | Engineering > Tape Operator | tape operator
+transfer_engineer | Engineering > Transfer Engineer | transfer engineer
+restoration_engineer | Engineering > Restoration Engineer | restoration engineer
+remastering_engineer | Engineering > Remastering Engineer | remastering engineer, remastered by
+lacquer_cut | Engineering > Lacquer Cut | lacquer cut, lacquer cutting
+cutting_engineer | Engineering > Cutting Engineer | cutting engineer
+dolby_atmos_mix | Engineering > Dolby Atmos Mix | dolby atmos mix, atmos mix
+immersive_mix | Engineering > Immersive Mix | immersive mix, spatial mix
+
+cover_design | Presentation > Cover Design | cover design
+artwork | Presentation > Artwork | artwork, artwork by
+annotation | Presentation > Annotation | annotation, annotated by
+research | Presentation > Research | research, researched by
+reissue_coordination | Presentation > Reissue Coordination | reissue coordination
+
+
+# v1.0.6 role-table audit additions: Beatles / Kanye / Godspeed / Miles / Eno
+# These additions are intentionally broad enough to catch common MusicBrainz-style credits
+# without trying to mirror every MusicBrainz relationship or every Roon role.
+
+# Composition additions
+musical_arrangement | Composition > Arranger | musical arrangement, musical arrangements
+
+# Performer / ensemble additions
+guest_performer | Performer > Guest Performer | guest performer
+additional_vocals | Performer > Vocals > Additional Vocals | additional vocals
+other_vocals | Performer > Vocals > Other Vocals | other vocals
+guest_vocals | Performer > Vocals > Guest Vocals | guest vocals
+guest_background_vocals | Performer > Vocals > Background Vocals > Guest Background Vocals | guest background vocals
+band | Performer > Ensemble > Band | band
+
+# Bass and guitar additions
+bass | Performer > Instruments > Bass > Bass | bass
+steel_guitar | Performer > Instruments > Guitar > Steel Guitar | steel guitar
+lap_steel_guitar | Performer > Instruments > Guitar > Lap Steel Guitar | lap steel guitar, lap steel
+lead_guitar | Performer > Instruments > Guitar > Lead Guitar | lead guitar
+rhythm_guitar | Performer > Instruments > Guitar > Rhythm Guitar | rhythm guitar
+
+# Keyboard additions
+grand_piano | Performer > Instruments > Keyboards > Grand Piano | grand piano
+prepared_piano | Performer > Instruments > Keyboards > Prepared Piano | prepared piano
+leslie_piano | Performer > Instruments > Keyboards > Leslie Piano | leslie piano
+rhodes_piano | Performer > Instruments > Keyboards > Electric Piano > Rhodes Piano | rhodes piano, rhodes piano, rhodes, fender rhodes
+electronic_organ | Performer > Instruments > Keyboards > Electronic Organ | electronic organ
+hammond_organ | Performer > Instruments > Keyboards > Hammond Organ | hammond organ, hammond
+farfisa | Performer > Instruments > Keyboards > Farfisa | farfisa, farfisa organ
+harpsichord | Performer > Instruments > Keyboards > Harpsichord | harpsichord
+clavichord | Performer > Instruments > Keyboards > Clavichord | clavichord
+moog | Performer > Instruments > Keyboards > Synthesizer > Moog | moog, moog synthesizer
+
+# Woodwind / brass additions
+brass | Performer > Instruments > Brass > Brass | brass, brass section
+brass_and_woodwind | Performer > Instruments > Brass and Woodwind | brass and woodwind, brass and woodwinds, brass/woodwind, brass/woodwinds
+
+# Percussion additions. Keep generic Percussion last through display sorting.
+handclaps | Performer > Instruments > Percussion > Handclaps | handclaps, hand claps, claps, clapping
+maracas | Performer > Instruments > Percussion > Maracas | maracas
+castanets | Performer > Instruments > Percussion > Castanets | castanets
+cowbell | Performer > Instruments > Percussion > Cowbell | cowbell
+tubular_bells | Performer > Instruments > Percussion > Tubular Bells | tubular bells
+snare_drum | Performer > Instruments > Percussion > Snare Drum | snare drum
+tabla | Performer > Instruments > Percussion > Tabla | tabla
+
+# Electronic / tape / treatments
+instruments | Performer > Instruments > Instruments | instruments, all instruments, all other instruments
+drum_machine | Performer > Instruments > Electronic / DJ > Drum Machine | drum machine
+tape | Performer > Instruments > Electronic / DJ > Tape | tape
+tape_loops | Performer > Instruments > Electronic / DJ > Tape Loops | tape loops, tape loop
+loops | Performer > Instruments > Electronic / DJ > Loops | loops
+treatments | Performer > Instruments > Electronic / DJ > Treatments | treatments, sound treatments, instrument treatments
+loop_treatments | Performer > Instruments > Electronic / DJ > Loop Treatments | loop treatments
+
+# Other instruments and visual/presentation performance roles
+tambura | Performer > Instruments > Other Instruments > Tambura | tambura, tanpura
+sitar | Performer > Instruments > Other Instruments > Sitar | sitar
+koto | Performer > Instruments > Other Instruments > Koto | koto
+erhu | Performer > Instruments > Other Instruments > Erhu | erhu
+film_projections | Presentation > Film Projections | film projections, 16mm film projections, projections
+visuals | Presentation > Visuals | visuals, visual projection, visual projections
+
+# Production / programming additions
+drum_machine_programming | Production > Programming > Drum Machine Programming | drum machine programming, drum machine and keyboard programming
+synthesizer_programming | Production > Programming > Synthesizer Programming | synthesizer programming, synthetizer programming, synth programming
+additional_synthesizer_programming | Production > Programming > Additional Synthesizer Programming | additional synthesizer programming, additionnal synthetizer programming, additional synth programming
+
+# Engineering additions / aliases
+live_sound_engineer | Engineering > Live Sound Engineer | live sound engineer
+monitor_engineer | Engineering > Monitor Engineer | monitor engineer

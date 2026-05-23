@@ -1,0 +1,23 @@
+PLUGIN_PERSONNELTAGS
+	EN	Personnel Tags
+
+PLUGIN_PERSONNELTAGS_DESC
+	EN	Contributor role display from personnel metadata tags.
+
+PLUGIN_PERSONNELTAGS_MENU_TITLE
+	EN	Personnel Tags
+
+PLUGIN_PERSONNELTAGS_SETTINGS_TITLE
+	EN	Personnel Tags Settings
+
+PLUGIN_PERSONNELTAGS_SETTINGS_BODY
+	EN	Reads personnel metadata tags and groups contributors by role.
+
+PLUGIN_PERSONNELTAGS_CUSTOM_TAG_IMPORTER
+	EN	Custom Tag Importer
+
+PLUGIN_PERSONNELTAGS_PERSONNEL_TAG
+	EN	Personnel tag name
+
+PLUGIN_PERSONNELTAGS_PERSONNEL_TAG_DESC
+	EN	The custom tag name imported by Custom Tag Importer. Usually PERSONNEL.

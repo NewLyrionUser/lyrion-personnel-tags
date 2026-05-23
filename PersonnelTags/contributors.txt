@@ -1,0 +1,9 @@
+# Optional contributor sort-name overrides.
+# Format:
+# Display Name | Sort Name
+#
+# Examples:
+# Miles Davis | Davis, Miles
+# Wayne Shorter | Shorter, Wayne
+# J Dilla | Dilla, J
+# The Beatles | Beatles, The

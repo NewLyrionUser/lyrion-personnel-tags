@@ -1,0 +1,24 @@
+# Personnel Tags display modifiers / attributes
+# v1.0.4 introduces parser support for common MusicBrainz-style role modifiers.
+# These are not imported as separate hierarchy roles; they help broad roles match
+# when the exact role text is not in roles.txt. The original role wording remains
+# visible as the subrole.
+#
+# Examples:
+#   Guest Soprano Saxophone -> maps to Soprano Saxophone, displays Guest Soprano Saxophone
+#   Assistant Recording Engineer -> maps to Recording Engineer, displays Assistant Recording Engineer
+#   Trumpet (uncredited) -> maps to Trumpet, displays Trumpet (uncredited)
+#
+assistant
+associate
+additional
+co
+guest
+principal
+lead
+solo
+featured
+supervising
+uncredited
+uncredited on initial release
+credited on later release

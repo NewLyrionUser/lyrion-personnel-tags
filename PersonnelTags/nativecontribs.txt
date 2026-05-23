@@ -1,0 +1,6 @@
+# Native Lyrion contributor role | Personnel Tags role alias | enabled | displayed subrole
+# Only these native roles are considered. Artist/Album Artist/Track Artist are not imported.
+Composer | composer | yes | Composer
+Conductor | conductor | yes | Conductor
+Ensemble | ensemble | yes | Ensemble
+Band | ensemble | yes | Band

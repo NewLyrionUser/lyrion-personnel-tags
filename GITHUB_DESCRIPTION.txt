@@ -1,0 +1,1 @@
+Experimental Lyrion Music Server plugin for displaying detailed personnel credits from PERSONNEL tags, MusicBrainz/Picard-style involved-people tags, role-specific custom tags, and selected native LMS contributor roles.
